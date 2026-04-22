@@ -1,0 +1,171 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* WRAPPER */
+.investors-wrapper {
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+/* ================= INVESTORS TOP ================= */
+.investors-top {
+  display: flex;
+  padding: 60px 80px;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+/* LEFT TEXT */
+.left-text {
+  width: 250px;
+}
+
+.small-heading {
+  font-size: 12px;
+  color: #888;
+  letter-spacing: 1px;
+}
+
+.left-text h2 {
+  font-size: 32px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+/* LOGOS */
+.logos-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+  align-items: center;
+}
+
+.logos-grid img {
+  max-width: 120px;
+  width: 100%;
+  opacity: 0.9;
+}
+
+/* ================= CERTIFICATIONS ================= */
+.certifications {
+  padding: 40px 80px;
+  border-top: 1px solid #eee;
+}
+
+.cert-logos {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.cert-logos img {
+  height: 50px;
+  max-width: 100%;
+  opacity: 0.9;
+}
+
+/* ================= CTA ================= */
+.cta-section {
+  margin-top: 30px;
+  background: #d4d700;
+  padding: 60px 80px;
+}
+
+.cta-content h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #111;
+}
+
+.cta-content p {
+  margin-top: 10px;
+  color: #333;
+}
+
+.cta-content button {
+  margin-top: 20px;
+  background: #1e2a78;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .investors-top {
+    padding: 50px 40px;
+    gap: 40px;
+  }
+
+  .logos-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .cta-content h2 {
+    font-size: 28px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .investors-top {
+    flex-direction: column; /* 🔴 STACK */
+    padding: 40px 20px;
+  }
+
+  .left-text {
+    width: 100%;
+  }
+
+  .left-text h2 {
+    font-size: 24px;
+  }
+
+  .logos-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .certifications {
+    padding: 30px 20px;
+  }
+
+  .cert-logos {
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .cta-section {
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .cta-content h2 {
+    font-size: 22px;
+  }
+
+  .cta-content p {
+    font-size: 14px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .logos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cta-content h2 {
+    font-size: 18px;
+  }
+}

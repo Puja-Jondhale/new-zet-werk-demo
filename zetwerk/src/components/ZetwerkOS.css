@@ -1,0 +1,84 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* CONTAINER */
+.zetwerk-container {
+  text-align: center;
+  padding: 80px 20px;
+  background: #f3f4f6;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* TITLE */
+.title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #0a1a44;
+}
+
+/* SUBTITLE */
+.subtitle {
+  max-width: 850px;
+  margin: 20px auto 40px;
+  color: #6b7280;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* IMAGE */
+.os-image {
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .title {
+    font-size: 36px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    max-width: 700px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .zetwerk-container {
+    padding: 50px 15px;
+  }
+
+  .title {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .subtitle {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+
+  .os-image {
+    max-width: 100%;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .title {
+    font-size: 22px;
+  }
+
+  .subtitle {
+    font-size: 12px;
+  }
+}

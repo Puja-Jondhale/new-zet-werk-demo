@@ -1,0 +1,85 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* SECTION */
+.advantage-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px;
+  background: #f5f5f5;
+  font-family: "Inter", sans-serif;
+  gap: 40px;
+}
+
+/* LEFT */
+.left {
+  width: 40%;
+}
+
+.left h1 {
+  font-size: 48px;
+  font-weight: 500;
+  color: #1c2b4a;
+  line-height: 1.2;
+}
+
+/* RIGHT */
+.right {
+  width: 60%;
+  display: flex;
+  justify-content: center;
+}
+
+.circle-img {
+  width: 100%;   /* 🔴 FIXED */
+  max-width: 600px;
+  height: auto;
+  opacity: 0.9;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .advantage-section {
+    padding: 60px 40px;
+  }
+
+  .left h1 {
+    font-size: 36px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .advantage-section {
+    flex-direction: column; /* 🔴 STACK */
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+
+  .left h1 {
+    font-size: 28px;
+  }
+
+  .circle-img {
+    max-width: 100%;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .left h1 {
+    font-size: 24px;
+  }
+}

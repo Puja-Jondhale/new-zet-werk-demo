@@ -1,0 +1,165 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* CONTAINER */
+.footprint-container {
+  padding: 60px 80px;
+  background: #fff;
+}
+
+/* HEADER */
+.footprint-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+/* LEFT */
+.left h1 {
+  font-size: 44px;
+  font-weight: 700;
+  color: #333;
+  line-height: 1.2;
+}
+
+.small-title {
+  font-size: 14px;
+  color: #777;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+/* RIGHT */
+.right {
+  width: 40%;
+}
+
+.right p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* MAP */
+.map-section {
+  margin-top: 60px;
+  position: relative;
+}
+
+.map-section img {
+  width: 100%;
+  opacity: 0.6;
+}
+
+/* DOTS */
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #4caf50;
+  border-radius: 50%;
+  position: absolute;
+}
+
+/* POSITION */
+.usa {
+  top: 45%;
+  left: 18%;
+}
+
+.europe {
+  top: 38%;
+  left: 50%;
+}
+
+.india {
+  top: 58%;
+  left: 70%;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .footprint-container {
+    padding: 50px 40px;
+  }
+
+  .left h1 {
+    font-size: 34px;
+  }
+
+  .right {
+    width: 50%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .footprint-container {
+    padding: 40px 20px;
+  }
+
+  .footprint-header {
+    flex-direction: column; /* 🔴 STACK */
+  }
+
+  .right {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .left h1 {
+    font-size: 26px;
+  }
+
+  .right p {
+    font-size: 13px;
+  }
+
+  .map-section {
+    margin-top: 40px;
+  }
+
+  /* 🔴 Make dots scale better */
+  .dot {
+    width: 8px;
+    height: 8px;
+  }
+
+  .usa {
+    left: 15%;
+    top: 42%;
+  }
+
+  .europe {
+    left: 48%;
+    top: 35%;
+  }
+
+  .india {
+    left: 68%;
+    top: 55%;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .left h1 {
+    font-size: 22px;
+  }
+
+  .right p {
+    font-size: 12px;
+  }
+
+  .dot {
+    width: 6px;
+    height: 6px;
+  }
+}

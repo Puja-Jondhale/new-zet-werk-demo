@@ -1,0 +1,139 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* SECTION */
+.suppliers-section {
+  background: #f3f4f6;
+  padding: 80px 60px;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= REGIONS ================= */
+.regions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+/* CARD */
+.region-card {
+  background: #dcdfe3;
+  padding: 25px;
+}
+
+.region-card h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #0a1a44;
+}
+
+/* TWO COLUMN LIST */
+.two-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* LIST */
+ul {
+  list-style: none;
+}
+
+li {
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #0a1a44;
+  position: relative;
+  padding-left: 18px;
+}
+
+/* GREEN DOT */
+li::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  background: #c4ff00;
+  border-radius: 50%;
+  position: absolute;
+  left: 0;
+  top: 7px;
+}
+
+/* ================= STATS ================= */
+.stats {
+  margin-top: 80px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  gap: 20px;
+}
+
+.stat h1 {
+  font-size: 64px;
+  color: #0a1a44;
+}
+
+.stat p {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #6b7280;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .suppliers-section {
+    padding: 60px 40px;
+  }
+
+  .regions {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stat h1 {
+    font-size: 48px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .suppliers-section {
+    padding: 40px 20px;
+  }
+
+  .regions {
+    grid-template-columns: 1fr; /* 🔴 STACK */
+  }
+
+  .two-columns {
+    flex-direction: column;
+  }
+
+  .stats {
+    flex-direction: column; /* 🔴 STACK */
+    gap: 40px;
+  }
+
+  .stat h1 {
+    font-size: 40px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .stat h1 {
+    font-size: 32px;
+  }
+
+  li {
+    font-size: 13px;
+  }
+}
