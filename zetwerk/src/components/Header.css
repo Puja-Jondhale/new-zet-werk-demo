@@ -7,6 +7,14 @@
   font-family: 'Inter', sans-serif;
 }
 
+.container {
+  max-width: 1200px;   /* control width */
+  margin: 0 auto;      /* center */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
 /* NAVBAR */
 .navbar {
   background: #081a3a;

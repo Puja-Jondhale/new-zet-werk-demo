@@ -1,5 +1,5 @@
 import React from "react";
-import "./verticals.css";
+import "./Verticals.css";
 
 const data = [
   {
@@ -36,28 +36,33 @@ const data = [
 
 const Verticals = () => {
   return (
-    <section className="verticals-container">
-      <h1 className="heading">SIX VERTICALS. ONE STANDARD.</h1>
+    <section className="verticals">
+      <div className="verticals-inner">
 
-      <div className="grid">
-        {data.map((item, index) => (
-          <div
-            className="card"
-            key={index}
-            style={{ backgroundImage: `url(${item.img})` }}
-          >
-            <div className="overlay">
-              <div className="content">
-                <div className="text">
-                  <h2>{item.title}</h2>
-                  <p>{item.desc}</p>
+        {/* HEADER */}
+        <h1 className="heading">SIX VERTICALS. ONE STANDARD.</h1>
+
+        {/* GRID → 2 ROWS × 3 COLUMNS */}
+        <div className="grid">
+          {data.map((item, i) => (
+            <div
+              className="card"
+              key={i}
+              style={{ backgroundImage: `url(${item.img})` }}
+            >
+              <div className="overlay">
+                <div className="content">
+                  <div className="text">
+                    <h2>{item.title}</h2>
+                    <p>{item.desc}</p>
+                  </div>
+                  <div className="arrow">›</div>
                 </div>
-
-                <div className="arrow">›</div>
               </div>
             </div>
-          </div>
-        ))}
+          ))}
+        </div>
+
       </div>
     </section>
   );

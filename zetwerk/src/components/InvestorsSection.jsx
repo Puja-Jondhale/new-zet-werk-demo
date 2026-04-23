@@ -5,7 +5,6 @@ const InvestorsSection = () => {
   return (
     <section className="investors-wrapper">
 
-      {/* INVESTORS */}
       <div className="investors-top">
 
         <div className="left-text">
@@ -28,10 +27,8 @@ const InvestorsSection = () => {
 
       </div>
 
-      {/* CERTIFICATIONS */}
       <div className="certifications">
-
-        <div className="left-text">
+         <div className="left-text">
           <p className="small-heading">CERTIFICATIONS</p>
         </div>
 
@@ -45,7 +42,6 @@ const InvestorsSection = () => {
 
       </div>
 
-      {/* CTA */}
       <div className="cta-section">
         <div className="cta-content">
           <h2>READY TO MANUFACTURE AT SCALE?</h2>

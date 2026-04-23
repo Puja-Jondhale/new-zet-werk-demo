@@ -12,6 +12,16 @@
   background: #fff;
 }
 
+.footprint-container {
+  padding: 60px 80px;
+  background: #fff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
 /* HEADER */
 .footprint-header {
   display: flex;

@@ -9,6 +9,7 @@
 .stats-container {
   display: flex;
   width: 100%;
+  max-width: 1200%;
   min-height: 400px;
   background: #1c1c1c;
   color: white;

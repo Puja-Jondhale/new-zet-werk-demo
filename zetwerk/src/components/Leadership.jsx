@@ -53,36 +53,40 @@ const team = [
     role: "Chief Marketing Officer",
     img: "/jayadevan-pk.png",
   },
-  {
-    name: "Manish Agarwal",
-    role: "Leadership Team",
-    img: "/Manish-Agarwal.png",
-  },
 ];
 
 const Leadership = () => {
   return (
-    <section className="leadership-section">
-      <div className="container">
-        <p className="subtitle">OUR TEAM</p>
-        <h1 className="title">Leadership</h1>
+    <section className="leadership">
+      <div className="leadership-inner">
 
+        {/* HEADER */}
+        <div className="header">
+          <p className="subtitle">OUR TEAM</p>
+          <h1 className="title">Leadership</h1>
+        </div>
+
+        {/* GRID */}
         <div className="grid">
-          {team.map((member, index) => (
-            <div className="card" key={index}>
-              <div className="image-wrapper">
-                <img src={member.img} alt={member.name} />
+          {team.map((m, i) => (
+            <div className="card" key={i}>
 
+              <div className="avatar">
+                <img src={m.img} alt={m.name} />
+
+                {/* LINKEDIN ICON (HOVER ONLY) */}
                 <div className="linkedin">
                   <FaLinkedinIn />
                 </div>
               </div>
 
-              <h3>{member.name}</h3>
-              <p>{member.role}</p>
+              <h3>{m.name}</h3>
+              <p>{m.role}</p>
+
             </div>
           ))}
         </div>
+
       </div>
     </section>
   );
