@@ -29,7 +29,7 @@ const InvestorsSection = () => {
 
       <div className="certifications">
          <div className="left-text">
-          <p className="small-heading">CERTIFICATIONS</p>
+          <h2>CERTIFICATIONS</h2>
         </div>
 
         <div className="cert-logos">

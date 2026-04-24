@@ -53,20 +53,22 @@
 
 /* ================= CERTIFICATIONS ================= */
 .certifications {
-  padding: 40px 80px;
+  padding: 30px 80px;
   border-top: 1px solid #eee;
 }
 
+/* LOGOS */
 .cert-logos {
-  display: flex;
-  gap: 60px;
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
   align-items: center;
-  flex-wrap: wrap;
 }
 
-.cert-logos img {
-  height: 50px;
-  max-width: 100%;
+.logos-grid img {
+  max-width: 120px;
+  width: 100%;
   opacity: 0.9;
 }
 
@@ -119,7 +121,8 @@
 /* Mobile */
 @media (max-width: 768px) {
   .investors-top {
-    flex-direction: column; /* 🔴 STACK */
+    flex-direction: column;
+    /* 🔴 STACK */
     padding: 40px 20px;
   }
 

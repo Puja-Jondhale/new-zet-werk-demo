@@ -38,11 +38,8 @@ const Verticals = () => {
   return (
     <section className="verticals">
       <div className="verticals-inner">
-
-        {/* HEADER */}
         <h1 className="heading">SIX VERTICALS. ONE STANDARD.</h1>
 
-        {/* GRID → 2 ROWS × 3 COLUMNS */}
         <div className="grid">
           {data.map((item, i) => (
             <div
