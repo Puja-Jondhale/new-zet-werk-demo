@@ -1,0 +1,2199 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://localhost:5173/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="./zetwerk_files/client"></script>
+
+    
+    <link rel="icon" type="image/svg+xml" href="http://localhost:5173/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zetwerk</title>
+  <style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/index.css">:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #9ca3af;
+    --text-h: #f3f4f6;
+    --bg: #16171d;
+    --border: #2e303a;
+    --code-bg: #1f2028;
+    --accent: #c084fc;
+    --accent-bg: rgba(192, 132, 252, 0.15);
+    --accent-border: rgba(192, 132, 252, 0.5);
+    --social-bg: rgba(47, 48, 58, 0.5);
+    --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  }
+
+  #social .button-icon {
+    filter: invert(1) brightness(2);
+  }
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
+</style><style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/components/Header.css">@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.container {
+  max-width: 1200px;   /* control width */
+  margin: 0 auto;      /* center */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background: #081a3a;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 30px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* DESKTOP MENU */
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* BUTTON */
+
+.quote-btn {
+  background: #d6ff00;
+  border: none;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* HAMBURGER */
+
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -260px;
+  width: 260px;
+  height: 100%;
+  background: #081a3a;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: 0.3s;
+  z-index: 1000;
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* CLOSE BUTTON */
+
+.close {
+  font-size: 22px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+/* MOBILE BUTTON */
+
+.mobile-btn {
+  background: #d6ff00;
+  border: none;
+  padding: 12px;
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+/* OVERLAY */
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: 999;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .nav-links,
+  .quote-btn {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}</style><style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/components/Home.css">* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  width: 100%;
+  max-width: 1200%;
+  overflow-x: hidden;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* HERO */
+.hero {
+  width: 100%;
+  height: 100vh;
+  min-height: 500px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* VIDEO */
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* OVERLAY */
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* CONTENT */
+.hero-content {
+  position: relative;
+  color: white;
+  padding-left: 80px;
+  max-width: 700px;
+  z-index: 1;
+}
+
+.hero-content h1 {
+  font-size: 80px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.hero-content p {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #ccc;
+}
+
+.learn-btn {
+  margin-top: 30px;
+  background-color: #d4ff00;
+  border: none;
+  padding: 14px 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .hero-content {
+    padding-left: 50px;
+  }
+
+  .hero-content h1 {
+    font-size: 60px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero {
+    height: 90vh;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .hero-content {
+    padding: 0 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .learn-btn {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+}</style><style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/components/About.css">* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.about-container {
+  width: 100%;
+  max-width: 1200%;
+  background-color: #ffffff;
+  padding: 80px 60px;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.about-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* TITLE */
+.who-we-are {
+  font-size: 14px;
+  font-weight: 600;
+  color: #777;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.main-heading {
+  font-size: 48px;
+  font-weight: 700;
+  color: #333;
+  line-height: 1.2;
+  margin-bottom: 40px;
+}
+
+/* TEXT (2 COLUMN DESKTOP) */
+.about-text {
+  column-count: 2;
+  column-gap: 60px;
+
+  font-size: 16px;
+  color: #666;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .about-container {
+    padding: 60px 40px;
+  }
+
+  .main-heading {
+    font-size: 36px;
+  }
+
+  .about-text {
+    column-count: 2;
+    column-gap: 40px;
+    font-size: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .about-container {
+    padding: 40px 20px;
+  }
+
+  .who-we-are {
+    font-size: 12px;
+  }
+
+  .main-heading {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  .about-text {
+    column-count: 1; /* 🔴 KEY FIX */
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: left;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .main-heading {
+    font-size: 24px;
+  }
+
+  .about-text {
+    font-size: 13px;
+  }
+}</style><style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/components/StatSection.css">* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* CONTAINER */
+.stats-container {
+  display: flex;
+  width: 100%;
+  max-width: 1200%;
+  min-height: 400px;
+  background: #1c1c1c;
+  color: white;
+}
+
+/* LEFT IMAGE */
+.stats-left {
+  width: 50%;
+}
+
+.stats-left img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* RIGHT CONTENT */
+.stats-right {
+  width: 50%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 50px;
+  gap: 40px;
+  align-content: center;
+}
+
+/* BOX */
+.stat-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-box h2 {
+  font-size: 48px;
+  font-weight: 700;
+  color: white;
+}
+
+.stat-box .title {
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-top: 10px;
+  color: #aaa;
+}
+
+.stat-box span {
+  font-size: 12px;
+  margin-top: 8px;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+/* FULL WIDTH BOX */
+.stat-box.full {
+  grid-column: span 2;
+  color: white;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .stats-right {
+    padding: 40px;
+    gap: 30px;
+  }
+
+  .stat-box h2 {
+    font-size: 36px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .stats-container {
+    flex-direction: column; /* 🔴 STACK */
+  }
+
+  .stats-left {
+    width: 100%;
+    height: 250px;
+  }
+
+  .stats-right {
+    width: 100%;
+    grid-template-columns: 1fr; /* 🔴 SINGLE COLUMN */
+    padding: 30px 20px;
+  }
+
+  .stat-box.full {
+    grid-column: span 1;
+  }
+
+  .stat-box h2 {
+    font-size: 32px;
+  }
+
+  .stat-box .title {
+    font-size: 12px;
+  }
+
+  .stat-box span {
+    font-size: 12px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .stats-left {
+    height: 200px;
+  }
+
+  .stat-box h2 {
+    font-size: 28px;
+  }
+}</style><style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/components/Verticals.css">/* FULL WIDTH SECTION */
+.verticals {
+  width: 100%;
+  padding: 80px 0;
+  background: #f5f6f7;
+  font-family: "Inter", sans-serif;
+}
+
+/* CONTAINER */
+.verticals-inner {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* TITLE */
+.heading {
+  font-size: 42px;
+  font-weight: 700;
+  color: #0b1c3d;
+  margin-bottom: 40px;
+}
+
+/* GRID → EXACT 2 ROWS × 3 COLUMNS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* FIXED */
+  grid-template-rows: repeat(2, 300px);  /* FORCE 2 ROWS */
+  gap: 25px;
+}
+
+/* CARD */
+.card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* DARK OVERLAY */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  transition: 0.3s;
+  z-index: 1;
+}
+
+.card:hover::before {
+  background: rgba(0,0,0,0.6);
+}
+
+/* CONTENT WRAP */
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+/* TEXT + ARROW */
+.content {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 22px;
+  color: white;
+}
+
+/* TEXT */
+.text h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: white;
+}
+
+.text p {
+  font-size: 13px;
+  opacity: 0.9;
+  line-height: 1.4;
+}
+
+/* ARROW */
+.arrow {
+  width: 36px;
+  height: 36px;
+  background: #d6ff00;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 18px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.card:hover .arrow {
+  transform: translateX(6px);
+}
+
+/* ------------------ RESPONSIVE ------------------ */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+  }
+
+  .card {
+    height: 250px;
+  }
+
+  .heading {
+    font-size: 32px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    height: 220px;
+  }
+
+  .heading {
+    font-size: 20px;
+  }
+
+  .verticals-inner {
+    padding: 0 15px;
+  }
+
+  .content {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px;
+  }
+
+  .text h2 {
+    font-size: 14px;
+  }
+
+  .text p {
+    font-size: 11px;
+  }
+
+  .arrow {
+    display: none;
+  }
+}</style><style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/components/clients.css">/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* CONTAINER */
+.clients-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 80px;
+  background: #fff;
+  gap: 40px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+/* LEFT */
+.clients-left {
+  width: 40%;
+}
+
+.small-title {
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.clients-left h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111;
+  line-height: 1.3;
+}
+
+/* RIGHT */
+.clients-right {
+  width: 60%;
+  overflow: hidden;
+}
+
+/* SLIDER */
+.slider {
+  width: 100%;
+  overflow: hidden;
+}
+
+.slide-track {
+  display: flex;
+  width: calc(160px * 16);
+  animation: scroll 20s linear infinite;
+}
+
+.slide-track img {
+  width: 100px;
+  margin: 0 20px;
+  object-fit: contain;
+}
+
+/* ANIMATION */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .clients-container {
+    padding: 40px;
+  }
+
+  .clients-left h2 {
+    font-size: 26px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .clients-container {
+    flex-direction: column; /* 🔴 STACK */
+    align-items: flex-start;
+    padding: 30px 20px;
+  }
+
+  .clients-left {
+    width: 100%;
+  }
+
+  .clients-right {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .clients-left h2 {
+    font-size: 22px;
+  }
+
+  .slide-track {
+    animation: scroll 15s linear infinite; /* faster for mobile */
+  }
+
+  .slide-track img {
+    width: 80px; /* 🔴 smaller logos */
+    margin: 0 15px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .clients-left h2 {
+    font-size: 18px;
+  }
+
+  .slide-track img {
+    width: 70px;
+  }
+}</style><style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/components/advantage.css">/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.advantage-section {
+  padding: 80px;
+  background: #f5f5f5;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+/* SECTION */
+.advantage-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px;
+  background: #f5f5f5;
+  font-family: "Inter", sans-serif;
+  gap: 40px;
+}
+
+/* LEFT */
+.left {
+  width: 40%;
+}
+
+.left h1 {
+  font-size: 48px;
+  font-weight: 500;
+  color: #1c2b4a;
+  line-height: 1.2;
+}
+
+/* RIGHT */
+.right {
+  width: 60%;
+  display: flex;
+  justify-content: center;
+}
+
+.circle-img {
+  width: 100%;   /* 🔴 FIXED */
+  max-width: 600px;
+  height: auto;
+  opacity: 0.9;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .advantage-section {
+    padding: 60px 40px;
+  }
+
+  .left h1 {
+    font-size: 36px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .advantage-section {
+    flex-direction: column; /* 🔴 STACK */
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+
+  .left h1 {
+    font-size: 28px;
+  }
+
+  .circle-img {
+    max-width: 100%;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .left h1 {
+    font-size: 24px;
+  }
+}</style><style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/components/GlobalFootprint.css">/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* CONTAINER */
+.footprint-container {
+  padding: 60px 80px;
+  background: #fff;
+}
+
+.footprint-container {
+  padding: 60px 80px;
+  background: #fff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+/* HEADER */
+.footprint-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+/* LEFT */
+.left h1 {
+  font-size: 44px;
+  font-weight: 700;
+  color: #333;
+  line-height: 1.2;
+}
+
+.small-title {
+  font-size: 14px;
+  color: #777;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+/* RIGHT */
+.right {
+  width: 40%;
+}
+
+.right p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* MAP */
+.map-section {
+  margin-top: 60px;
+  position: relative;
+}
+
+.map-section img {
+  width: 100%;
+  opacity: 0.6;
+}
+
+/* DOTS */
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #4caf50;
+  border-radius: 50%;
+  position: absolute;
+}
+
+/* POSITION */
+.usa {
+  top: 45%;
+  left: 18%;
+}
+
+.europe {
+  top: 38%;
+  left: 50%;
+}
+
+.india {
+  top: 58%;
+  left: 70%;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .footprint-container {
+    padding: 50px 40px;
+  }
+
+  .left h1 {
+    font-size: 34px;
+  }
+
+  .right {
+    width: 50%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .footprint-container {
+    padding: 40px 20px;
+  }
+
+  .footprint-header {
+    flex-direction: column; /* 🔴 STACK */
+  }
+
+  .right {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .left h1 {
+    font-size: 26px;
+  }
+
+  .right p {
+    font-size: 13px;
+  }
+
+  .map-section {
+    margin-top: 40px;
+  }
+
+  /* 🔴 Make dots scale better */
+  .dot {
+    width: 8px;
+    height: 8px;
+  }
+
+  .usa {
+    left: 15%;
+    top: 42%;
+  }
+
+  .europe {
+    left: 48%;
+    top: 35%;
+  }
+
+  .india {
+    left: 68%;
+    top: 55%;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .left h1 {
+    font-size: 22px;
+  }
+
+  .right p {
+    font-size: 12px;
+  }
+
+  .dot {
+    width: 6px;
+    height: 6px;
+  }
+}</style><style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/components/SuppliersSection.css">/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* SECTION */
+.suppliers-section {
+  background: #f3f4f6;
+  padding: 80px 60px;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= REGIONS ================= */
+.regions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+/* CARD */
+.region-card {
+  background: #dcdfe3;
+  padding: 25px;
+}
+
+.region-card h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #0a1a44;
+}
+
+/* TWO COLUMN LIST */
+.two-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* LIST */
+ul {
+  list-style: none;
+}
+
+li {
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #0a1a44;
+  position: relative;
+  padding-left: 18px;
+}
+
+/* GREEN DOT */
+li::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  background: #c4ff00;
+  border-radius: 50%;
+  position: absolute;
+  left: 0;
+  top: 7px;
+}
+
+/* ================= STATS ================= */
+.stats {
+  margin-top: 80px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  gap: 20px;
+}
+
+.stat h1 {
+  font-size: 64px;
+  color: #0a1a44;
+}
+
+.stat p {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #6b7280;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .suppliers-section {
+    padding: 60px 40px;
+  }
+
+  .regions {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stat h1 {
+    font-size: 48px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .suppliers-section {
+    padding: 40px 20px;
+  }
+
+  .regions {
+    grid-template-columns: 1fr; /* 🔴 STACK */
+  }
+
+  .two-columns {
+    flex-direction: column;
+  }
+
+  .stats {
+    flex-direction: column; /* 🔴 STACK */
+    gap: 40px;
+  }
+
+  .stat h1 {
+    font-size: 40px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .stat h1 {
+    font-size: 32px;
+  }
+
+  li {
+    font-size: 13px;
+  }
+}</style><style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/components/ZetwerkOS.css">/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* CONTAINER */
+.zetwerk-container {
+  text-align: center;
+  padding: 80px 20px;
+  background: #f3f4f6;
+  font-family: "Segoe UI", sans-serif;
+  max-width: 1200%;
+}
+
+/* TITLE */
+.title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #0a1a44;
+}
+
+/* SUBTITLE */
+.subtitle {
+  max-width: 850px;
+  margin: 20px auto 40px;
+  color: #6b7280;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* IMAGE */
+.os-image {
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .title {
+    font-size: 36px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    max-width: 700px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .zetwerk-container {
+    padding: 50px 15px;
+  }
+
+  .title {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .subtitle {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+
+  .os-image {
+    max-width: 100%;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .title {
+    font-size: 22px;
+  }
+
+  .subtitle {
+    font-size: 12px;
+  }
+}</style><style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/components/Board.css">/* FULL PAGE */
+.board {
+  width: 100%;
+  padding: 90px 0;
+  background: #ffffff;
+  font-family: "Inter", sans-serif;
+}
+
+/* INNER */
+.board-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* HEADER */
+.header {
+  text-align: left;
+  margin-bottom: 60px;
+}
+
+.subtitle {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #9aa0a6;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 46px;
+  font-weight: 400;
+  color: #0f172a;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 60px 30px;
+}
+
+/* CARD */
+.card {
+  text-align: center;
+  background-color: white;
+}
+
+/* AVATAR WRAPPER */
+.avatar {
+  width: 155px;
+  height: 155px;
+  border-radius: 50%;
+  background: #eef1f4;
+  overflow: hidden;
+  margin: 0 auto;
+  position: relative;
+  cursor: pointer; /* 🔥 cursor effect */
+}
+
+/* IMAGE */
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: 0.3s ease;
+}
+
+/* LINKEDIN ICON (HIDDEN DEFAULT) */
+.linkedin {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  width: 34px;
+  height: 34px;
+  background: #0a66c2;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 14px;
+
+  opacity: 0;
+  transform: scale(0.7);
+  transition: 0.25s ease;
+}
+
+/* SHOW ICON ON HOVER */
+.avatar:hover .linkedin {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* IMAGE SLIGHT ZOOM ON HOVER */
+.avatar:hover img {
+  transform: scale(1.05);
+}
+
+/* NAME */
+.card h3 {
+  font-size: 15px;
+  font-weight: 500;
+  color: #111827;
+  margin-top: 14px;
+}
+
+/* ROLE */
+.card p {
+  font-size: 12.5px;
+  color: #6b7280;
+  margin-top: 6px;
+  line-height: 1.4;
+  background-color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .title {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}</style><style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/components/Leadership.css">
+/* FULL PAGE */
+.leadership {
+  width: 100%;
+  padding: 90px 0;
+  background: #ffffff;
+  font-family: "Inter", sans-serif;
+}
+
+/* INNER CONTAINER */
+.leadership-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* HEADER (LEFT ALIGNED like Zetwerk) */
+.header {
+  text-align: left;
+  margin-bottom: 60px;
+}
+
+.subtitle {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #9aa0a6;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 46px;
+  font-weight: 400;
+  color: #0f172a;
+  letter-spacing: -0.6px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 60px 30px;
+}
+
+/* CARD */
+.card {
+  text-align: center;
+}
+
+/* AVATAR */
+.avatar {
+  width: 155px;
+  height: 155px;
+  border-radius: 50%;
+  background: #eef1f4;
+  overflow: hidden;
+  margin: 0 auto;
+  position: relative;
+  cursor: pointer; /* IMPORTANT */
+}
+
+/* IMAGE */
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: 0.3s ease;
+}
+
+/* LINKEDIN ICON (HIDDEN DEFAULT) */
+.linkedin {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #0a66c2;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 14px;
+
+  opacity: 0;
+  transform: scale(0.7);
+  transition: 0.25s ease;
+}
+
+/* SHOW ICON ON HOVER */
+.avatar:hover .linkedin {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* IMAGE ZOOM ON HOVER */
+.avatar:hover img {
+  transform: scale(1.05);
+}
+
+/* NAME */
+.card h3 {
+  font-size: 15px;
+  font-weight: 500;
+  color: #111827;
+  margin-top: 14px;
+}
+
+/* ROLE */
+.card p {
+  font-size: 12.5px;
+  color: #6b7280;
+  margin-top: 6px;
+  line-height: 1.4;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .title {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}</style><style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/components/InvestorsSection.css">/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* WRAPPER */
+.investors-wrapper {
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+/* ================= INVESTORS TOP ================= */
+.investors-top {
+  display: flex;
+  padding: 60px 80px;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+/* LEFT TEXT */
+.left-text {
+  width: 250px;
+}
+
+.small-heading {
+  font-size: 12px;
+  color: #888;
+  letter-spacing: 1px;
+}
+
+.left-text h2 {
+  font-size: 32px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+/* LOGOS */
+.logos-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+  align-items: center;
+}
+
+.logos-grid img {
+  max-width: 120px;
+  width: 100%;
+  opacity: 0.9;
+}
+
+/* ================= CERTIFICATIONS ================= */
+.certifications {
+  padding: 30px 80px;
+  border-top: 1px solid #eee;
+}
+
+/* LOGOS */
+.cert-logos {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+  align-items: center;
+}
+
+.logos-grid img {
+  max-width: 120px;
+  width: 100%;
+  opacity: 0.9;
+}
+
+/* ================= CTA ================= */
+.cta-section {
+  margin-top: 30px;
+  background: #d4d700;
+  padding: 60px 80px;
+}
+
+.cta-content h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #111;
+}
+
+.cta-content p {
+  margin-top: 10px;
+  color: #333;
+}
+
+.cta-content button {
+  margin-top: 20px;
+  background: #1e2a78;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .investors-top {
+    padding: 50px 40px;
+    gap: 40px;
+  }
+
+  .logos-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .cta-content h2 {
+    font-size: 28px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .investors-top {
+    flex-direction: column;
+    /* 🔴 STACK */
+    padding: 40px 20px;
+  }
+
+  .left-text {
+    width: 100%;
+  }
+
+  .left-text h2 {
+    font-size: 24px;
+  }
+
+  .logos-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .certifications {
+    padding: 30px 20px;
+  }
+
+  .cert-logos {
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .cta-section {
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .cta-content h2 {
+    font-size: 22px;
+  }
+
+  .cta-content p {
+    font-size: 14px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .logos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cta-content h2 {
+    font-size: 18px;
+  }
+}</style><style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/components/Footer.css">/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #0b1d4a;
+  color: #fff;
+  padding: 40px 60px;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= TOP ================= */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.logo-section h1 {
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: white;
+}
+
+.right-top {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 18px;
+}
+
+.quote-btn {
+  background-color: #c6e21c;
+  border: none;
+  padding: 10px 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ================= GRID ================= */
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-grid h4 {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.footer-grid p {
+  font-size: 13px;
+  color: #ccc;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+/* NEWSLETTER */
+.newsletter input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  background: #ddd;
+}
+
+.subscribe-btn {
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* ================= BOTTOM ================= */
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .footer {
+    padding: 40px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .footer {
+    padding: 30px 20px;
+  }
+
+  /* TOP STACK */
+  .footer-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .right-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  /* GRID STACK */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  /* BOTTOM STACK */
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+  }
+
+  .logo-section h1 {
+    font-size: 24px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .footer {
+    padding: 25px 15px;
+  }
+
+  .logo-section h1 {
+    font-size: 20px;
+  }
+
+  .social-icons {
+    font-size: 16px;
+  }
+}</style><style type="text/css" data-vite-dev-id="D:/React Projects/zetwerk app/zetwerk/src/App.css">.counter {
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+  margin-bottom: 24px;
+
+  &:hover {
+    border-color: var(--accent-border);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.hero {
+  position: relative;
+
+  .base,
+  .framework,
+  .vite {
+    inset-inline: 0;
+    margin: 0 auto;
+  }
+
+  .base {
+    width: 170px;
+    position: relative;
+    z-index: 0;
+  }
+
+  .framework,
+  .vite {
+    position: absolute;
+  }
+
+  .framework {
+    z-index: 1;
+    top: 34px;
+    height: 28px;
+    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
+      scale(1.4);
+  }
+
+  .vite {
+    z-index: 0;
+    top: 107px;
+    height: 26px;
+    width: auto;
+    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
+      scale(0.8);
+  }
+}
+
+#center {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  place-content: center;
+  place-items: center;
+  flex-grow: 1;
+
+  @media (max-width: 1024px) {
+    padding: 32px 20px 24px;
+    gap: 18px;
+  }
+}
+
+#next-steps {
+  display: flex;
+  border-top: 1px solid var(--border);
+  text-align: left;
+
+  & > div {
+    flex: 1 1 0;
+    padding: 32px;
+    @media (max-width: 1024px) {
+      padding: 24px 20px;
+    }
+  }
+
+  .icon {
+    margin-bottom: 16px;
+    width: 22px;
+    height: 22px;
+  }
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+#docs {
+  border-right: 1px solid var(--border);
+
+  @media (max-width: 1024px) {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}
+
+#next-steps ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 8px;
+  margin: 32px 0 0;
+
+  .logo {
+    height: 18px;
+  }
+
+  a {
+    color: var(--text-h);
+    font-size: 16px;
+    border-radius: 6px;
+    background: var(--social-bg);
+    display: flex;
+    padding: 6px 12px;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: box-shadow 0.3s;
+
+    &:hover {
+      box-shadow: var(--shadow);
+    }
+    .button-icon {
+      height: 18px;
+      width: 18px;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    li {
+      flex: 1 1 calc(50% - 8px);
+    }
+
+    a {
+      width: 100%;
+      justify-content: center;
+      box-sizing: border-box;
+    }
+  }
+}
+
+#spacer {
+  height: 88px;
+  border-top: 1px solid var(--border);
+  @media (max-width: 1024px) {
+    height: 48px;
+  }
+}
+
+.ticks {
+  position: relative;
+  width: 100%;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    top: -4.5px;
+    border: 5px solid transparent;
+  }
+
+  &::before {
+    left: 0;
+    border-left-color: var(--border);
+  }
+  &::after {
+    right: 0;
+    border-right-color: var(--border);
+  }
+}
+</style></head>
+  <body>
+    <div id="root"><header class="navbar"><div class="logo">ZETWERK</div><nav class="nav-links"><a href="http://localhost:5173/#">INDUSTRIES ▾</a><a href="http://localhost:5173/#">PEOPLE ▾</a><a href="http://localhost:5173/#">RESOURCES ▾</a><a href="http://localhost:5173/#">INVESTOR RELATIONS</a></nav><button class="quote-btn">Get a Quote Now →</button><div class="hamburger">☰</div></header><div class="sidebar "><div class="close">✕</div><a href="http://localhost:5173/#">INDUSTRIES ▾</a><a href="http://localhost:5173/#">PEOPLE ▾</a><a href="http://localhost:5173/#">RESOURCES ▾</a><a href="http://localhost:5173/#">INVESTOR RELATIONS</a><button class="mobile-btn">Get a Quote Now →</button></div><div class="home"><section class="hero"><video autoplay="" loop="" playsinline="" class="bg-video"><source src="/81241-576082910_medium.mp4" type="video/mp4"></video><div class="overlay"></div><div class="hero-content"><h1>Maximize <br>Manufacturing.</h1><p>Catalyze the world's ideas into products.</p><button class="learn-btn">Learn More →</button></div></section></div><section class="about-container"><div class="about-wrapper"><p class="who-we-are">WHO WE ARE</p><h1 class="main-heading">MAKE FOR INDIA,<br>MAKE FOR THE WORLD</h1><p class="about-text">As a technology-led, asset-light manufacturing platform, we deliver diversified industrial products across sectors including utilities, renewables, consumer electronics, AI infrastructure, space &amp; defence, oil &amp; gas, and industrial automation and aerospace both in India and globally. Our manufacturing platform served 1100+ customers across 19 countries, through 5,400 third-party suppliers across 25 countries and 20+ owned manufacturing facilities across four countries. Our flexible, tech-enabled model orchestrates global supply chains to accelerate time-to-market and ensure quality at any scale. From design to logistics, we offer a "one-stop shop" for customers looking to purchase multiple products across categories. Serving everyone from startups to 98 of India’s Fortune 500 companies, we simplify the manufacturing lifecycle through a single, transparent platform that optimizes underutilized global capacity.</p></div></section><section class="stats-container"><div class="stats-left"><img alt="earth" src="./zetwerk_files/hp-stats-bg.jpg"></div><div class="stats-right"><div class="stat-box"><h2>1100+</h2><p class="title">CUSTOMERS</p><span>ACTIVE CUSTOMERS ACROSS 19 COUNTRIES</span></div><div class="stat-box"><h2>5400+</h2><p class="title">SUPPLIERS</p><span>THIRD-PARTY SUPPLIERS ACROSS 26 COUNTRIES</span></div><div class="stat-box full"><h2>20+</h2><p class="title">FACILITIES</p><span>OWNED MANUFACTURING FACILITIES ACROSS 4 COUNTRIES</span></div></div></section><section class="verticals"><div class="verticals-inner"><h1 class="heading">SIX VERTICALS. ONE STANDARD.</h1><div class="grid"><div class="card" style="background-image: url(&quot;/energy.jpg&quot;);"><div class="overlay"><div class="content"><div class="text"><h2>Energy</h2><p>Components and fabricated systems for renewables and power infrastructure.</p></div><div class="arrow">›</div></div></div></div><div class="card" style="background-image: url(&quot;/electronics.jpg&quot;);"><div class="overlay"><div class="content"><div class="text"><h2>Electronics</h2><p>Assembly and vertical integration for India's leading consumer electronics brands.</p></div><div class="arrow">›</div></div></div></div><div class="card" style="background-image: url(&quot;/aerospace.jpg&quot;);"><div class="overlay"><div class="content"><div class="text"><h2>Aerospace &amp; Defence</h2><p>Precision components and systems for defence platforms and aerospace applications.</p></div><div class="arrow">›</div></div></div></div><div class="card" style="background-image: url(&quot;/commodities.jpg&quot;);"><div class="overlay"><div class="content"><div class="text"><h2>Commodities</h2><p>Global sourcing and supply chain solutions.</p></div><div class="arrow">›</div></div></div></div><div class="card" style="background-image: url(&quot;/infrastructure.jpg&quot;);"><div class="overlay"><div class="content"><div class="text"><h2>Infrastructure</h2><p>End-to-end infra manufacturing and EPC solutions.</p></div><div class="arrow">›</div></div></div></div><div class="card" style="background-image: url(&quot;/precision.jpg&quot;);"><div class="overlay"><div class="content"><div class="text"><h2>Precision</h2><p>High-precision manufacturing solutions.</p></div><div class="arrow">›</div></div></div></div></div></div></section><section class="clients-container"><div class="clients-left"><p class="small-title">OUR CUSTOMERS</p><h2>Zetwerk's manufacturing network caters to clients around the globe.</h2></div><div class="clients-right"><div class="slider"><div class="slide-track"><img alt="" src="./zetwerk_files/acer.svg"><img alt="" src="./zetwerk_files/bbl.svg"><img alt="" src="./zetwerk_files/bharat-bijlee.svg"><img alt="" src="./zetwerk_files/boat.svg"><img alt="" src="./zetwerk_files/cg-power.svg"><img alt="" src="./zetwerk_files/drdo.svg"><img alt="" src="./zetwerk_files/headwater.svg"><img alt="" src="./zetwerk_files/indian-oil.svg"><img alt="" src="./zetwerk_files/lt-mhi.svg"><img alt="" src="./zetwerk_files/mortenson.svg"><img alt="" src="./zetwerk_files/nalco.svg"><img alt="" src="./zetwerk_files/nextpower.svg"><img alt="" src="./zetwerk_files/nextracker.svg"><img alt="" src="./zetwerk_files/noise.svg"><img alt="" src="./zetwerk_files/nordex.svg"><img alt="" src="./zetwerk_files/ntpc.svg"></div></div></div></section><section class="advantage-section"><div class="left"><h1>The Zetwerk Advantage</h1></div><div class="right"><img alt="Zetwerk Advantage" class="circle-img" src="./zetwerk_files/hp-zetwerk-advantage.png"></div></section><section class="footprint-container"><div class="footprint-header"><div class="left"><p class="small-title">OUR FOOTPRINT</p><h1>GLOBAL THINKING, LOCAL <br> EXECUTION</h1></div><div class="right"><p>Our 'Make for India, Make for the World' approach allows us to optimize where and how products are manufactured. By combining geographic flexibility with digital control, Zetwerk helps customers navigate tariffs, reduce costs, and scale globally.</p></div></div><div class="map-section"><img alt="world map" src="./zetwerk_files/hp-map.svg"><span class="dot usa"></span><span class="dot europe"></span><span class="dot india"></span></div></section><section class="suppliers-section"><div class="regions"><div class="region-card"><h3>NORTH AMERICA (2)</h3><ul><li>USA</li><li>Mexico</li></ul></div><div class="region-card"><h3>EUROPE (12)</h3><div class="two-columns"><ul><li>Switzerland</li><li>Sweden</li><li>Ireland</li><li>Denmark</li><li>Italy</li><li>Poland</li></ul><ul><li>UK</li><li>Belgium</li><li>Germany</li><li>Spain</li><li>Slovenia</li><li>Finland</li></ul></div></div><div class="region-card"><h3>ASIA (10)</h3><div class="two-columns"><ul><li>India</li><li>China</li><li>South Korea</li><li>Thailand</li><li>Taiwan</li></ul><ul><li>Singapore</li><li>UAE</li><li>Japan</li><li>Vietnam</li><li>Israel</li></ul></div></div></div><div class="stats"><div class="stat"><h1>20+</h1><p>OWNED FACILITIES ACROSS<br>INDIA, US, MEXICO, &amp; EUROPE</p></div><div class="stat"><h1>5400+</h1><p>SUPPLIERS ACROSS 25<br>COUNTRIES INCLUDING INDIA</p></div><div class="stat"><h1>1100+</h1><p>CUSTOMERS SERVED ACROSS<br>19 COUNTRIES</p></div></div></section><section class="zetwerk-container"><h1 class="title">THE ZETWERK OS</h1><p class="subtitle">Zetwerk OS is our proprietary digital backbone, designed to orchestrate complex manufacturing programs across global suppliers, diverse geographies, and multi-category product lines. It transforms traditional supply chains into a synchronized, data-driven ecosystem.</p><img alt="Zetwerk OS Diagram" class="os-image" src="./zetwerk_files/hp-zetwerk-os.svg"></section><section class="board"><div class="board-inner"><div class="header"><p class="subtitle">BOARD &amp; ADVISORS</p><h1 class="title">Guided by Experience</h1></div><div class="grid"><div class="card"><div class="avatar"><img alt="Amrit Acharya" src="./zetwerk_files/Amrit-Acharya.png"><a href="http://localhost:5173/#" class="linkedin" target="_blank" rel="noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></a></div><h3>Amrit Acharya</h3><p>Co-founder &amp; Chief Executive Officer</p></div><div class="card"><div class="avatar"><img alt="Srinath Ramakrishnan" src="./zetwerk_files/Srinath-Ramakkrushnan.png"><a href="http://localhost:5173/#" class="linkedin" target="_blank" rel="noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></a></div><h3>Srinath Ramakrishnan</h3><p>Co-founder &amp; Chief Operating Officer</p></div><div class="card"><div class="avatar"><img alt="Jai Shankar Krishnan" src="./zetwerk_files/jai-shankar-krishnan.png"><a href="http://localhost:5173/#" class="linkedin" target="_blank" rel="noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></a></div><h3>Jai Shankar Krishnan</h3><p>Non-Executive Independent Director</p></div><div class="card"><div class="avatar"><img alt="Sanjiv Rangrass" src="./zetwerk_files/Sanjiv-Rangrass.png"><a href="http://localhost:5173/#" class="linkedin" target="_blank" rel="noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></a></div><h3>Sanjiv Rangrass</h3><p>Non-Executive Independent Director</p></div><div class="card"><div class="avatar"><img alt="Vinod Kumar Dasari" src="./zetwerk_files/Vinod-Kumar-Dasari.png"><a href="http://localhost:5173/#" class="linkedin" target="_blank" rel="noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></a></div><h3>Vinod Kumar Dasari</h3><p>Non-Executive Independent Director</p></div><div class="card"><div class="avatar"><img alt="Aruna Sundararajan" src="./zetwerk_files/aruna-sundararajan.jpeg"><a href="http://localhost:5173/#" class="linkedin" target="_blank" rel="noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></a></div><h3>Aruna Sundararajan</h3><p>Non-Executive Independent Director</p></div><div class="card"><div class="avatar"><img alt="Shailesh Lakhani" src="./zetwerk_files/Shailesh-Lakhani.png"><a href="http://localhost:5173/#" class="linkedin" target="_blank" rel="noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></a></div><h3>Shailesh Lakhani</h3><p>Non-Executive, Non-Independent Director</p></div><div class="card"><div class="avatar"><img alt="Prayank Swaroop" src="./zetwerk_files/Prayank-Swaroop.png"><a href="http://localhost:5173/#" class="linkedin" target="_blank" rel="noreferrer"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></a></div><h3>Prayank Swaroop</h3><p>Nominee Director</p></div></div></div></section><section class="leadership"><div class="leadership-inner"><div class="header"><p class="subtitle">OUR TEAM</p><h1 class="title">Leadership</h1></div><div class="grid"><div class="card"><div class="avatar"><img alt="Amrit Acharya" src="./zetwerk_files/Amrit-Acharya.png"><div class="linkedin"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></div></div><h3>Amrit Acharya</h3><p>Co-founder &amp; Chief Executive Officer</p></div><div class="card"><div class="avatar"><img alt="Srinath Ramakrishnan" src="./zetwerk_files/Srinath-Ramakkrushnan.png"><div class="linkedin"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></div></div><h3>Srinath Ramakrishnan</h3><p>Co-founder &amp; Chief Operating Officer</p></div><div class="card"><div class="avatar"><img alt="Ankit Fatehpuria" src="./zetwerk_files/Ankit-Fatehpuria.png"><div class="linkedin"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></div></div><h3>Ankit Fatehpuria</h3><p>Chief Financial Officer</p></div><div class="card"><div class="avatar"><img alt="Rahul Sharma" src="./zetwerk_files/Rahul-Sharma.png"><div class="linkedin"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></div></div><h3>Rahul Sharma</h3><p>Managing Director, Precision Business (Electronics)</p></div><div class="card"><div class="avatar"><img alt="Vishal Chaudhary" src="./zetwerk_files/Vishal-Chaudhary.png"><div class="linkedin"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></div></div><h3>Vishal Chaudhary</h3><p>Managing Director, Aerospace &amp; Defence</p></div><div class="card"><div class="avatar"><img alt="Subba Raju Komaravolu" src="./zetwerk_files/raju-komaravolu.png"><div class="linkedin"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></div></div><h3>Subba Raju Komaravolu</h3><p>CEO, Energy &amp; Capital Goods (India)</p></div><div class="card"><div class="avatar"><img alt="Vadim Yakubov" src="./zetwerk_files/Vadim-Yakubov.png"><div class="linkedin"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></div></div><h3>Vadim Yakubov</h3><p>CEO, Zetwerk USA &amp; Europe</p></div><div class="card"><div class="avatar"><img alt="Ginu Nair" src="./zetwerk_files/ot-ginu-nair.png"><div class="linkedin"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></div></div><h3>Ginu Nair</h3><p>Chief Human Resources Officer</p></div><div class="card"><div class="avatar"><img alt="Rahul Agarwal" src="./zetwerk_files/ot-rahul-agarwal.png"><div class="linkedin"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></div></div><h3>Rahul Agarwal</h3><p>Chief Product and Technology Officer</p></div><div class="card"><div class="avatar"><img alt="Jayadevan PK" src="./zetwerk_files/jayadevan-pk.png"><div class="linkedin"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg></div></div><h3>Jayadevan PK</h3><p>Chief Marketing Officer</p></div></div></div></section><section class="investors-wrapper"><div class="investors-top"><div class="left-text"><p class="small-heading">OUR INVESTORS</p><h2>Backed by the best</h2></div><div class="logos-grid"><img alt="" src="./zetwerk_files/pic1.svg"><img alt="" src="./zetwerk_files/pic2.svg"><img alt="" src="./zetwerk_files/pic3.svg"><img alt="" src="./zetwerk_files/pic4.svg"><img alt="" src="./zetwerk_files/pic5.svg"><img alt="" src="./zetwerk_files/pic6.svg"><img alt="" src="./zetwerk_files/pic7.svg"><img alt="" src="./zetwerk_files/pic8.svg"><img alt="" src="./zetwerk_files/pic9.svg"><img alt="" src="./zetwerk_files/pic10.svg"></div></div><div class="certifications"><div class="left-text"><h2>CERTIFICATIONS</h2></div><div class="cert-logos"><img alt="" src="./zetwerk_files/iso-1.svg"><img alt="" src="./zetwerk_files/npc.svg"><img alt="" src="./zetwerk_files/indian-railway.svg"><img alt="" src="./zetwerk_files/eil.svg"><img alt="" src="./zetwerk_files/asme.svg"></div></div><div class="cta-section"><div class="cta-content"><h2>READY TO MANUFACTURE AT SCALE?</h2><p>Tell us about your product. We'll figure out the rest.</p><button>Contact us →</button></div></div></section><footer class="footer"><div class="footer-top"><div class="logo-section"><h1>ZETWERK</h1></div><div class="right-top"><div class="social-icons"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 512 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"></path></svg><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 320 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"></path></svg><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 576 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"></path></svg></div><button class="quote-btn">Get a Quote Now →</button></div></div><div class="footer-grid"><div><h4>INDUSTRIES</h4><p>Electronics</p><p>Aerospace and Defence</p><p>Energy transition</p><p>Capital Goods</p><p>Product and technology</p><p>Commodities</p><p>Precision Manufacturing</p><p>Capabilities</p></div><div><h4>PEOPLE</h4><p>Our Team</p><p>Board &amp; Advisors</p><p>Life at Zetwerk</p><p>Careers</p></div><div><h4>RESOURCES</h4><p>Press Release</p><p>Media Center</p></div><div><h4>INVESTOR RELATIONS</h4></div><div class="newsletter"><h4>Subscribe To Zetwerk Newsletter</h4><input placeholder="Your Email Address" type="email"><button class="subscribe-btn">Subscribe</button></div></div><div class="footer-bottom"><p>© 2026 ZETWERK</p><div class="links"><span>CSR POLICY</span><span>DISCLOSURE</span></div></div></footer></div>
+    <script type="module" src="./zetwerk_files/main.jsx"></script>
+  
+
+</body></html>
