@@ -53,11 +53,14 @@
 
 /* ================= CERTIFICATIONS ================= */
 .certifications {
+  display: flex; /* ✅ FIX */
+  align-items: center;
+  gap: 60px;
   padding: 30px 80px;
   border-top: 1px solid #eee;
 }
 
-/* LOGOS */
+/* CERT LOGOS */
 .cert-logos {
   flex: 1;
   display: grid;
@@ -66,7 +69,8 @@
   align-items: center;
 }
 
-.logos-grid img {
+/* ✅ FIXED SELECTOR */
+.cert-logos img {
   max-width: 120px;
   width: 100%;
   opacity: 0.9;
@@ -104,12 +108,14 @@
 
 /* Tablet */
 @media (max-width: 1024px) {
-  .investors-top {
+  .investors-top,
+  .certifications {
     padding: 50px 40px;
     gap: 40px;
   }
 
-  .logos-grid {
+  .logos-grid,
+  .cert-logos {
     grid-template-columns: repeat(4, 1fr);
   }
 
@@ -120,9 +126,9 @@
 
 /* Mobile */
 @media (max-width: 768px) {
-  .investors-top {
-    flex-direction: column;
-    /* 🔴 STACK */
+  .investors-top,
+  .certifications {
+    flex-direction: column; /* ✅ STACK FIX */
     padding: 40px 20px;
   }
 
@@ -134,18 +140,10 @@
     font-size: 24px;
   }
 
-  .logos-grid {
+  .logos-grid,
+  .cert-logos {
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
-  }
-
-  .certifications {
-    padding: 30px 20px;
-  }
-
-  .cert-logos {
-    justify-content: center;
-    gap: 30px;
   }
 
   .cta-section {
@@ -164,7 +162,8 @@
 
 /* Small Mobile */
 @media (max-width: 480px) {
-  .logos-grid {
+  .logos-grid,
+  .cert-logos {
     grid-template-columns: repeat(2, 1fr);
   }
 
