@@ -1,5 +1,5 @@
 import React from "react";
-import "./advantage.css";
+import "./Advantage.css";
 
 const Advantage = () => {
   return (

@@ -1,5 +1,5 @@
 import React from "react";
-import "./clients.css";
+import "./Clients.css";
 
 const Clients = () => {
   return (
