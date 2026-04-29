@@ -28,12 +28,26 @@ const GlobalFootprint = () => {
 
       {/* MAP */}
       <div className="map-section">
-        <img src="/hp-map.svg" alt="world map" />
+      <img src="/hp-map.svg" alt="world map" />
 
-        <span className="dot usa"></span>
-        <span className="dot europe"></span>
-        <span className="dot india"></span>
+      {/* DOTS */}
+      <span className="dot usa"></span>
+      <span className="dot europe"></span>
+      <span className="dot india"></span>
+
+      {/* LEGEND */}
+      <div className="map-legend">
+        <div className="legend-item">
+          <span className="legend-box"></span>
+          <p>SUPPLIERS COUNTRIES</p>
+        </div>
+
+        <div className="legend-item">
+          <span className="legend-dot"></span>
+          <p>MANUFACTURING FACILITIES</p>
+        </div>
       </div>
+    </div>
 
     </section>
   );

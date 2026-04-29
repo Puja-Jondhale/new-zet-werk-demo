@@ -1,45 +1,114 @@
 import React, { useState } from "react";
 import "./Header.css";
 
-export default function Header() {
-  const [open, setOpen] = useState(false);
+const Header = () => {
+  const [dropdown, setDropdown] = useState(null);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <>
-      {/* NAVBAR */}
-      <header className="navbar">
-        <div className="logo">ZETWERK</div>
+    <header className="header">
 
-        {/* DESKTOP MENU */}
-        <nav className="nav-links">
-          <a href="#">INDUSTRIES ▾</a>
-          <a href="#">PEOPLE ▾</a>
-          <a href="#">RESOURCES ▾</a>
-          <a href="#">INVESTOR RELATIONS</a>
+      <div className="nav-container">
+
+        {/* LOGO */}
+        <div className="logo">
+          <img src="/logo1.webp" alt="logo" />
+        </div>
+
+        {/* NAVBAR */}
+        <nav className="nav">
+          <ul>
+
+            <li
+              onMouseEnter={() => setDropdown("industries")}
+              onMouseLeave={() => setDropdown(null)}
+            >
+              INDUSTRIES <span className="arrow">▾</span>
+
+              
+            </li>
+
+            <li
+              onMouseEnter={() => setDropdown("people")}
+              onMouseLeave={() => setDropdown(null)}
+            >
+              PEOPLE <span className="arrow">▾</span>
+
+              
+            </li>
+
+            <li
+              onMouseEnter={() => setDropdown("resources")}
+              onMouseLeave={() => setDropdown(null)}
+            >
+              RESOURCES <span className="arrow">▾</span>
+
+              
+            </li>
+
+            <li>INVESTOR RELATIONS</li>
+
+          </ul>
         </nav>
 
-        <button className="quote-btn">Get a Quote Now →</button>
+        {/* BUTTON */}
+        <button className="cta-btn">
+          Get a Quote Now →
+        </button>
 
-        {/* MOBILE HAMBURGER */}
-        <div className="hamburger" onClick={() => setOpen(true)}>
-          ☰
+        {/* MOBILE MENU ICON */}
+        <div className="hamburger" onClick={() => setMenuOpen(!menuOpen)}>
+          <span></span>
+          <span></span>
+          <span></span>
         </div>
-      </header>
 
-      {/* MOBILE SIDEBAR */}
-      <div className={`sidebar ${open ? "active" : ""}`}>
-        <div className="close" onClick={() => setOpen(false)}>✕</div>
-
-        <a href="#">INDUSTRIES ▾</a>
-        <a href="#">PEOPLE ▾</a>
-        <a href="#">RESOURCES ▾</a>
-        <a href="#">INVESTOR RELATIONS</a>
-
-        <button className="mobile-btn">Get a Quote Now →</button>
       </div>
 
-      {/* OVERLAY */}
-      {open && <div className="overlay" onClick={() => setOpen(false)}></div>}
-    </>
+      <div className={`mobile-menu ${menuOpen ? "active" : ""}`}>
+
+      {/* CLOSE ICON */}
+      <div className="close-btn" onClick={() => setMenuOpen(false)}>✕</div>
+
+      {/* MENU */}
+      <ul className="mobile-nav">
+        <li>
+          INDUSTRIES <span>▾</span>
+        </li>
+        <li>
+          PEOPLE <span>▾</span>
+        </li>
+        <li>
+          RESOURCES <span>▾</span>
+        </li>
+        <li>INVESTOR RELATIONS</li>
+      </ul>
+
+      {/* BUTTON */}
+      <button className="mobile-cta">
+        Get a Quote Now →
+      </button>
+
+      {/* EXTRA LINKS */}
+      <div className="mobile-links">
+        <p>CSR POLICY</p>
+        <p>WHISTLE BLOWER POLICY</p>
+        <p>DISCLOSURE</p>
+      </div>
+
+      {/* SOCIAL ICONS */}
+      <div className="social-icons">
+        <i>𝕏</i>
+        <i>f</i>
+        <i>◎</i>
+        <i>in</i>
+        <i>▶</i>
+      </div>
+
+    </div>
+
+    </header>
   );
-}
+};
+
+export default Header;

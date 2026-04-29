@@ -5,12 +5,10 @@ const StatsSection = () => {
   return (
     <section className="stats-container">
 
-      {/* LEFT IMAGE */}
       <div className="stats-left">
         <img src="/hp-stats-bg.jpg" alt="earth" />
       </div>
 
-      {/* RIGHT CONTENT */}
       <div className="stats-right">
 
         <div className="stat-box">

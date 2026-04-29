@@ -1,27 +1,64 @@
-/* RESET */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   font-family: "Inter", sans-serif;
 }
-
-/* CONTAINER */
-.footprint-container {
-  padding: 60px 80px;
-  background: #fff;
+/* LEGEND CONTAINER */
+.map-legend {
+  position: absolute;
+  bottom: 20px;
+  left: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
-.footprint-container {
-  padding: 60px 80px;
-  background: #fff;
+/* ITEM */
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
+.legend-item p {
+  font-size: 12px;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+/* SUPPLIER BOX */
+.legend-box {
+  width: 14px;
+  height: 14px;
+  background: #4b5563;   /* dark grey like screenshot */
+}
+
+/* FACILITY DOT */
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  background: #d7ff00;   /* neon green */
+  border-radius: 50%;
+  border: 2px solid #1e293b;
+}
+
+/* UPDATE MAP DOT STYLE */
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #d7ff00;
+  border-radius: 50%;
+  border: 2px solid #1e293b;
+  position: absolute;
+}
+/* FULL WIDTH */
+.footprint-container {
   width: 100%;
+  padding: 60px 0;   /* ✅ only top/bottom */
+  background: #fff;
 }
+
 /* HEADER */
 .footprint-header {
   display: flex;
@@ -76,7 +113,7 @@
   position: absolute;
 }
 
-/* POSITION */
+/* POSITIONS */
 .usa {
   top: 45%;
   left: 18%;
@@ -92,31 +129,14 @@
   left: 70%;
 }
 
-/* ================= RESPONSIVE ================= */
-
-/* Tablet */
-@media (max-width: 1024px) {
-  .footprint-container {
-    padding: 50px 40px;
-  }
-
-  .left h1 {
-    font-size: 34px;
-  }
-
-  .right {
-    width: 50%;
-  }
-}
-
-/* Mobile */
+/* MOBILE */
 @media (max-width: 768px) {
   .footprint-container {
-    padding: 40px 20px;
+    padding: 40px 0;
   }
 
   .footprint-header {
-    flex-direction: column; /* 🔴 STACK */
+    flex-direction: column;
   }
 
   .right {
@@ -126,50 +146,5 @@
 
   .left h1 {
     font-size: 26px;
-  }
-
-  .right p {
-    font-size: 13px;
-  }
-
-  .map-section {
-    margin-top: 40px;
-  }
-
-  /* 🔴 Make dots scale better */
-  .dot {
-    width: 8px;
-    height: 8px;
-  }
-
-  .usa {
-    left: 15%;
-    top: 42%;
-  }
-
-  .europe {
-    left: 48%;
-    top: 35%;
-  }
-
-  .india {
-    left: 68%;
-    top: 55%;
-  }
-}
-
-/* Small Mobile */
-@media (max-width: 480px) {
-  .left h1 {
-    font-size: 22px;
-  }
-
-  .right p {
-    font-size: 12px;
-  }
-
-  .dot {
-    width: 6px;
-    height: 6px;
   }
 }

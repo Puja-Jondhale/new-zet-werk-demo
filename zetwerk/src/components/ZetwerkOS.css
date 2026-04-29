@@ -5,13 +5,13 @@
   box-sizing: border-box;
 }
 
-/* CONTAINER */
+/* FULL WIDTH SECTION */
 .zetwerk-container {
+  width: 100%;
   text-align: center;
-  padding: 80px 20px;
+  padding: 80px 0;   /* ✅ only top/bottom */
   background: #f3f4f6;
   font-family: "Segoe UI", sans-serif;
-  max-width: 1200%;
 }
 
 /* TITLE */
@@ -39,47 +39,16 @@
 
 /* ================= RESPONSIVE ================= */
 
-/* Tablet */
-@media (max-width: 1024px) {
-  .title {
-    font-size: 36px;
-  }
-
-  .subtitle {
-    font-size: 14px;
-    max-width: 700px;
-  }
-}
-
-/* Mobile */
 @media (max-width: 768px) {
   .zetwerk-container {
-    padding: 50px 15px;
+    padding: 50px 0;  /* still no side padding */
   }
 
   .title {
     font-size: 28px;
-    line-height: 1.2;
   }
 
   .subtitle {
     font-size: 13px;
-    line-height: 1.6;
-    margin-bottom: 30px;
-  }
-
-  .os-image {
-    max-width: 100%;
-  }
-}
-
-/* Small Mobile */
-@media (max-width: 480px) {
-  .title {
-    font-size: 22px;
-  }
-
-  .subtitle {
-    font-size: 12px;
   }
 }

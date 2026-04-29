@@ -9,12 +9,13 @@
 .investors-wrapper {
   font-family: Arial, sans-serif;
   background: #fff;
+  width: 100%;
 }
 
 /* ================= INVESTORS TOP ================= */
 .investors-top {
   display: flex;
-  padding: 60px 80px;
+  padding: 60px 0;   /* ❌ removed side padding */
   align-items: flex-start;
   gap: 60px;
 }
@@ -53,10 +54,10 @@
 
 /* ================= CERTIFICATIONS ================= */
 .certifications {
-  display: flex; /* ✅ FIX */
+  display: flex;
   align-items: center;
   gap: 60px;
-  padding: 30px 80px;
+  padding: 30px 0;  /* ❌ removed side padding */
   border-top: 1px solid #eee;
 }
 
@@ -69,7 +70,6 @@
   align-items: center;
 }
 
-/* ✅ FIXED SELECTOR */
 .cert-logos img {
   max-width: 120px;
   width: 100%;
@@ -80,7 +80,13 @@
 .cta-section {
   margin-top: 30px;
   background: #d4d700;
-  padding: 60px 80px;
+  padding: 60px 0;  /* ❌ removed side padding */
+}
+
+.cta-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px; /* optional small safe padding */
 }
 
 .cta-content h2 {
@@ -105,69 +111,37 @@
 }
 
 /* ================= RESPONSIVE ================= */
-
-/* Tablet */
 @media (max-width: 1024px) {
-  .investors-top,
-  .certifications {
-    padding: 50px 40px;
-    gap: 40px;
-  }
-
   .logos-grid,
   .cert-logos {
     grid-template-columns: repeat(4, 1fr);
   }
-
-  .cta-content h2 {
-    font-size: 28px;
-  }
 }
 
-/* Mobile */
 @media (max-width: 768px) {
   .investors-top,
   .certifications {
-    flex-direction: column; /* ✅ STACK FIX */
-    padding: 40px 20px;
+    flex-direction: column;
+    padding: 40px 0; /* full width */
   }
 
   .left-text {
     width: 100%;
   }
 
-  .left-text h2 {
-    font-size: 24px;
-  }
-
   .logos-grid,
   .cert-logos {
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-  }
-
-  .cta-section {
-    padding: 40px 20px;
-    text-align: center;
   }
 
   .cta-content h2 {
     font-size: 22px;
   }
-
-  .cta-content p {
-    font-size: 14px;
-  }
 }
 
-/* Small Mobile */
 @media (max-width: 480px) {
   .logos-grid,
   .cert-logos {
     grid-template-columns: repeat(2, 1fr);
-  }
-
-  .cta-content h2 {
-    font-size: 18px;
   }
 }

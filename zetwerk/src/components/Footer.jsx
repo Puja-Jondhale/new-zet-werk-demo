@@ -1,26 +1,23 @@
 import React from "react";
 import "./Footer.css";
 import {
+  FaXTwitter,
   FaFacebookF,
   FaInstagram,
   FaLinkedinIn,
-  FaYoutube
-} from "react-icons/fa";
-import { FaXTwitter } from "react-icons/fa6";
+  FaYoutube,
+} from "react-icons/fa6";
 
 const Footer = () => {
   return (
     <footer className="footer">
 
-      {/* TOP */}
+      {/* TOP BAR */}
       <div className="footer-top">
+        <div className="logo">ZETWERK</div>
 
-        <div className="logo-section">
-          <h1>ZETWERK</h1>
-        </div>
-
-        <div className="right-top">
-          <div className="social-icons">
+        <div className="top-right">
+          <div className="social">
             <FaXTwitter />
             <FaFacebookF />
             <FaInstagram />
@@ -28,17 +25,17 @@ const Footer = () => {
             <FaYoutube />
           </div>
 
-          <button className="quote-btn">
-            Get a Quote Now →
-          </button>
+          <button className="quote-btn">Get a Quote Now →</button>
         </div>
-
       </div>
 
-      {/* GRID */}
-      <div className="footer-grid">
+      <div className="divider"></div>
 
-        <div>
+      {/* MAIN GRID */}
+      <div className="footer-main">
+
+        {/* INDUSTRIES */}
+        <div className="col">
           <h4>INDUSTRIES</h4>
           <p>Electronics</p>
           <p>Aerospace and Defence</p>
@@ -50,7 +47,8 @@ const Footer = () => {
           <p>Capabilities</p>
         </div>
 
-        <div>
+        {/* PEOPLE */}
+        <div className="col">
           <h4>PEOPLE</h4>
           <p>Our Team</p>
           <p>Board & Advisors</p>
@@ -58,33 +56,34 @@ const Footer = () => {
           <p>Careers</p>
         </div>
 
-        <div>
+        {/* RESOURCES */}
+        <div className="col">
           <h4>RESOURCES</h4>
           <p>Press Release</p>
           <p>Media Center</p>
         </div>
 
-        <div>
+        {/* INVESTOR */}
+        <div className="col">
           <h4>INVESTOR RELATIONS</h4>
         </div>
 
+        {/* NEWSLETTER */}
         <div className="newsletter">
           <h4>Subscribe To Zetwerk Newsletter</h4>
-
           <input type="email" placeholder="Your Email Address" />
-
-          <button className="subscribe-btn">
-            Subscribe
-          </button>
+          <button>Subscribe</button>
         </div>
 
       </div>
+
+      <div className="divider"></div>
 
       {/* BOTTOM */}
       <div className="footer-bottom">
         <p>© 2026 ZETWERK</p>
 
-        <div className="links">
+        <div className="bottom-links">
           <span>CSR POLICY</span>
           <span>DISCLOSURE</span>
         </div>

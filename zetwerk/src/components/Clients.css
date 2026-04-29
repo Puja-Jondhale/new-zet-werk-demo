@@ -5,21 +5,16 @@
   box-sizing: border-box;
 }
 
-/* CONTAINER */
+/* FULL WIDTH */
 .clients-container {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 60px 80px;
+  padding: 60px 0;   /* ✅ only top/bottom */
   background: #fff;
   gap: 40px;
 }
 
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  width: 100%;
-}
 /* LEFT */
 .clients-left {
   width: 40%;
@@ -65,65 +60,27 @@
 
 /* ANIMATION */
 @keyframes scroll {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
 }
 
-/* ================= RESPONSIVE ================= */
-
-/* Tablet */
-@media (max-width: 1024px) {
-  .clients-container {
-    padding: 40px;
-  }
-
-  .clients-left h2 {
-    font-size: 26px;
-  }
-}
-
-/* Mobile */
+/* ================= MOBILE ================= */
 @media (max-width: 768px) {
   .clients-container {
-    flex-direction: column; /* 🔴 STACK */
-    align-items: flex-start;
-    padding: 30px 20px;
+    flex-direction: column;
+    padding: 40px 0; /* still no side padding */
   }
 
-  .clients-left {
-    width: 100%;
-  }
-
+  .clients-left,
   .clients-right {
     width: 100%;
-    margin-top: 20px;
   }
 
   .clients-left h2 {
     font-size: 22px;
   }
 
-  .slide-track {
-    animation: scroll 15s linear infinite; /* faster for mobile */
-  }
-
   .slide-track img {
-    width: 80px; /* 🔴 smaller logos */
-    margin: 0 15px;
-  }
-}
-
-/* Small Mobile */
-@media (max-width: 480px) {
-  .clients-left h2 {
-    font-size: 18px;
-  }
-
-  .slide-track img {
-    width: 70px;
+    width: 80px;
   }
 }

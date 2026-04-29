@@ -52,42 +52,39 @@ const team = [
     name: "Jayadevan PK",
     role: "Chief Marketing Officer",
     img: "/jayadevan-pk.png",
-  },
+  }
 ];
 
 const Leadership = () => {
   return (
     <section className="leadership">
-      <div className="leadership-inner">
 
-        {/* HEADER */}
-        <div className="header">
-          <p className="subtitle">OUR TEAM</p>
-          <h1 className="title">Leadership</h1>
-        </div>
-
-        {/* GRID */}
-        <div className="grid">
-          {team.map((m, i) => (
-            <div className="card" key={i}>
-
-              <div className="avatar">
-                <img src={m.img} alt={m.name} />
-
-                {/* LINKEDIN ICON (HOVER ONLY) */}
-                <div className="linkedin">
-                  <FaLinkedinIn />
-                </div>
-              </div>
-
-              <h3>{m.name}</h3>
-              <p>{m.role}</p>
-
-            </div>
-          ))}
-        </div>
-
+      {/* HEADER */}
+      <div className="leadership-header">
+        <p>OUR TEAM</p>
+        <h1>Leadership</h1>
       </div>
+
+      {/* GRID */}
+      <div className="leadership-grid">
+        {team.map((m, i) => (
+          <div className="leadership-card" key={i}>
+
+            <div className="leadership-avatar">
+              <img src={m.img} alt={m.name} />
+
+              <div className={`linkedin ${m.showIcon ? "always" : ""}`}>
+                <FaLinkedinIn />
+              </div>
+            </div>
+
+            <h3>{m.name}</h3>
+            <p>{m.role}</p>
+
+          </div>
+        ))}
+      </div>
+
     </section>
   );
 };

@@ -9,7 +9,6 @@
 .stats-container {
   display: flex;
   width: 100%;
-  max-width: 1200%;
   min-height: 400px;
   background: #1c1c1c;
   color: white;
@@ -31,7 +30,7 @@
   width: 50%;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  padding: 50px;
+  padding: 0;        /* ✅ removed all padding */
   gap: 40px;
   align-content: center;
 }
@@ -65,27 +64,13 @@
 /* FULL WIDTH BOX */
 .stat-box.full {
   grid-column: span 2;
-  color: white;
 }
 
 /* ================= RESPONSIVE ================= */
 
-/* Tablet */
-@media (max-width: 1024px) {
-  .stats-right {
-    padding: 40px;
-    gap: 30px;
-  }
-
-  .stat-box h2 {
-    font-size: 36px;
-  }
-}
-
-/* Mobile */
 @media (max-width: 768px) {
   .stats-container {
-    flex-direction: column; /* 🔴 STACK */
+    flex-direction: column;
   }
 
   .stats-left {
@@ -95,34 +80,11 @@
 
   .stats-right {
     width: 100%;
-    grid-template-columns: 1fr; /* 🔴 SINGLE COLUMN */
-    padding: 30px 20px;
+    grid-template-columns: 1fr;
+    padding: 0;   /* still zero */
   }
 
   .stat-box.full {
     grid-column: span 1;
-  }
-
-  .stat-box h2 {
-    font-size: 32px;
-  }
-
-  .stat-box .title {
-    font-size: 12px;
-  }
-
-  .stat-box span {
-    font-size: 12px;
-  }
-}
-
-/* Small Mobile */
-@media (max-width: 480px) {
-  .stats-left {
-    height: 200px;
-  }
-
-  .stat-box h2 {
-    font-size: 28px;
   }
 }

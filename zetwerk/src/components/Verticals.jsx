@@ -2,36 +2,12 @@ import React from "react";
 import "./Verticals.css";
 
 const data = [
-  {
-    title: "Energy",
-    desc: "Components and fabricated systems for renewables and power infrastructure.",
-    img: "/energy.jpg",
-  },
-  {
-    title: "Electronics",
-    desc: "Assembly and vertical integration for India's leading consumer electronics brands.",
-    img: "/electronics.jpg",
-  },
-  {
-    title: "Aerospace & Defence",
-    desc: "Precision components and systems for defence platforms and aerospace applications.",
-    img: "/aerospace.jpg",
-  },
-  {
-    title: "Commodities",
-    desc: "Global sourcing and supply chain solutions.",
-    img: "/commodities.jpg",
-  },
-  {
-    title: "Infrastructure",
-    desc: "End-to-end infra manufacturing and EPC solutions.",
-    img: "/infrastructure.jpg",
-  },
-  {
-    title: "Precision",
-    desc: "High-precision manufacturing solutions.",
-    img: "/precision.jpg",
-  },
+  { title: "Energy", desc: "Components and fabricated systems for renewables and power infrastructure.", img: "/energy.jpg" },
+  { title: "Electronics", desc: "Assembly and vertical integration for India's leading consumer electronics brands.", img: "/electronics.jpg" },
+  { title: "Aerospace & Defence", desc: "Precision components and systems for defence platforms and aerospace applications.", img: "/aerospace.jpg" },
+  { title: "Commodities", desc: "Global sourcing and supply chain solutions.", img: "/commodities.jpg" },
+  { title: "Infrastructure", desc: "End-to-end infra manufacturing and EPC solutions.", img: "/infrastructure.jpg" },
+  { title: "Precision", desc: "High-precision manufacturing solutions.", img: "/precision.jpg" },
 ];
 
 const Verticals = () => {
